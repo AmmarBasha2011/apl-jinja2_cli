@@ -1,0 +1,20 @@
+{
+  "name": "jinja2_cli",
+  "package": "jinja2-cli",
+  "version": "1.0.0",
+  "title": "مكتبة jinja2_cli — مكتبة jinja2cli للغة APL للغة APL",
+  "description": "مكتبة jinja2cli للغة APL. كلمات عربية للغة APL تلف حزمة jinja2cli.",
+  "entry": "jinja2_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jinja2-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jinja2_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jinja2_cli"
+}
